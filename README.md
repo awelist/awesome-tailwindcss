@@ -45,6 +45,7 @@ _Support ongoing maintenance and curation via [GitHub Sponsors](https://github.c
 - - [Preline UI](https://preline.co/) – Tailwind CSS components, blocks and templates, with headless JavaScript plugins for dropdowns, modals, tabs and more.
 - [Tailwind Elements](https://tailwind-elements.com/) – Bootstrap-style components built with Tailwind.
 - [Kometa UI Kit](https://kitwind.io/products/kometa) – Responsive blocks and components for marketing websites.
+- [HeroUI Editor](https://heroui-editor.tszones.com/) – MIT-licensed rich text block editor for React 19 whose toolbar, menus and dialogs are built with Tailwind CSS v4 and HeroUI v3 components.
 
 ## Templates & Starters
 
